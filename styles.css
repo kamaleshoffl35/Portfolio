@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    list-style-type: none;
+    text-decoration: none;
+    font-family: poppins;
+   
+}
+li {
+    float: left;
+}
+li a {
+    display: inline-block;
+    padding: 25px;
+    padding-right: 20px;
+}
+.name{
+    font-size: 25px;
+    color: black;
+}
+nav{
+    position: fixed;
+    background-color: chocolate;
+    object-fit: cover;
+    width: 100%;
+}
+.nav_items{
+    padding: 10px;
+    padding-right: 5px;
+}
+.nav_items a{
+    color: yellow;
+}
+.nav_items a:hover{
+    color: crimson;
+}
+.main{
+    background-color: aquamarine;
+}
+.Kamalesh{
+    padding-top: 140px;
+    padding-left: 230px;
+    color: rgb(167, 95, 1);
+    font-size: 40px;
+    margin-top: 30px;
+}
+p{
+    padding-left: 250px;
+}
+.home {
+        display: flex;
+        align-items: center; 
+        justify-content: space-between;
+        gap: 10px; 
+        margin: 20px;
+}
+.home img {
+        width: 220px;
+        height: auto;
+        margin-top: 140px;
+        border-radius: 15px; 
+        padding-right: 100px;
+}
+
+.about{
+    padding: 10px 40px 30px;
+    text-align: center;
+    word-wrap: break-word;
+    font-size: 20px;
+    line-height: 40px;
+    
+}
+.about-us{
+color: rgb(167, 95, 1);
+    padding: 20px;    
+}
+.skills {
+    color: rgb(167, 95, 1);
+    padding: 20px;
+}
+ .progress-container {
+        width: 400px; /* fixed width for bar */
+        background-color: #fff;
+        border: 2px solid black;
+        border-radius: 15px;
+        padding: 5px;
+        margin-bottom: 5px;
+    }
+
+    .progress-bar {
+        height: 20px;
+        background-color: rgb(233, 169, 31);
+        border-radius: 15px;
+    }
+
+    .progress-label {
+        text-align: right;
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+.bars{
+    display: grid;
+    grid-template-columns: auto auto  auto;
+    row-gap: 30px;
+    padding: 30px;
+}
+.projects {
+    color: rgb(167, 95, 1);
+    padding: 20px;
+}
+.project{
+    padding: 10px 40px 30px;
+    font-size: 20px;
+}
